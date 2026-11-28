@@ -66,7 +66,7 @@ window.I18N = {
     },
     achievements: {
       heading: "Achievements",
-      item1: "2nd place (cash prize) at a hackathon with an EdTech platform.",
+      item1: "2nd place at a hackathon with an EdTech platform.",
       item2: "3rd place at a hackathon with an educational project.",
       item3: "Komektez — a healthcare project for elderly people that received a grant from the Presidential Foundation."
     },
@@ -87,8 +87,7 @@ window.I18N = {
       heading: "Future plans",
       item1: "Focus on Go backend development.",
       item2: "Looking for a backend internship in summer 2027.",
-      item3: "Building REST API services with PostgreSQL and Docker, and a Go game server for Unity multiplayer.",
-      item4: "Learning new programming languages."
+      item3: "Learning new languages."
     },
     timeline: {
       heading: "My path",
@@ -106,7 +105,7 @@ window.I18N = {
       },
       card2: {
         title: "Movie recommendation platform",
-        desc: "A web platform that recommends films based on user preferences."
+        desc: "Web platform for movie recommendations."
       },
       card3: {
         title: "Unity games",
@@ -121,7 +120,11 @@ window.I18N = {
       heading: "Contact",
       emailLabel: "Email",
       githubLabel: "GitHub",
-      githubText: "github.com/Zhansaya318"
+      githubText: "github.com/Zhansaya318",
+      phoneLabel: "Phone",
+      phoneValue: "+7 (700) 000-00-00",
+      addressLabel: "Address",
+      addressValue: "Almaty, Kazakhstan"
     },
     form: {
       heading: "Send a message",
@@ -163,7 +166,7 @@ window.I18N = {
       projects: "Жобалар",
       contact: "Байланыс",
       ariaLang: "Тілді таңдау",
-      ariaTheme: "Түсті тақырыпты ауыстыру",
+      ariaTheme: "Түс тақырыбын ауыстыру",
       ariaMenu: "Навигация мәзірін ашу",
       ariaClose: "Навигация мәзірін жабу",
       skip: "Мазмұнға өту"
@@ -214,12 +217,12 @@ window.I18N = {
     },
     achievements: {
       heading: "Жетістіктер",
-      item1: "Хакатонда EdTech платформасымен 2-орын (ақшалай сыйлық).",
+      item1: "Хакатонда EdTech платформасымен 2-орын.",
       item2: "Хакатонда білім беру жобасымен 3-орын.",
       item3: "Komektez — қартарға арналған денсаулық сақтау жобасы, Президенттік қордан грант алды."
     },
     extracurricular: {
-      heading: "Үйірмеден тыс",
+      heading: "Сабақтан тыс іс-шаралар",
       text: "Университеттегі алғашқы семестрде мен мектеп оқушыларына куратор және математика пәнінің мұғалімі болып жұмыс істедім."
     },
     hobbies: {
@@ -235,8 +238,7 @@ window.I18N = {
       heading: "Болашақ жоспарлар",
       item1: "Go бэкенд әзірлеуге назар аудару.",
       item2: "2027 жылғы жазда бэкенд стажировкасын іздеу.",
-      item3: "PostgreSQL және Dockerмен REST API қызметтерін, сондай-ақ Unity мультиплейеріне арналған Go ойын серверін құру.",
-      item4: "Жаңа бағдарламалау тілдерін үйрену."
+      item3: "Жаңа тілдер үйрену."
     },
     timeline: {
       heading: "Менің жолым",
@@ -250,11 +252,11 @@ window.I18N = {
       heading: "Жобалар",
       card1: {
         title: "expense-analyzer",
-        desc: "Шығыстарды горутиндер мен арналарға негізделген жұмысшылар бассейні арқылы бір мезгілде талдайтын Go CLI құралы."
+        desc: "Шығыстарды горутиндер мен арналарға негізделген worker pool арқылы бір мезгілде талдайтын Go CLI құралы."
       },
       card2: {
         title: "Фильм ұсыну платформасы",
-        desc: "Пайдаланушы таңдауларына негізделген фильм ұсынатын веб-платформа."
+        desc: "Фильм ұсынуға арналған веб-платформа."
       },
       card3: {
         title: "Unity ойындары",
@@ -269,7 +271,11 @@ window.I18N = {
       heading: "Байланыс",
       emailLabel: "Эл. пошта",
       githubLabel: "GitHub",
-      githubText: "github.com/Zhansaya318"
+      githubText: "github.com/Zhansaya318",
+      phoneLabel: "Телефон",
+      phoneValue: "+7 (700) 000-00-00",
+      addressLabel: "Мекенжай",
+      addressValue: "Алматы, Қазақстан"
     },
     form: {
       heading: "Хабарлама жіберіңіз",
@@ -362,7 +368,7 @@ window.I18N = {
     },
     achievements: {
       heading: "Достижения",
-      item1: "2-е место (денежный приз) на хакатоне с EdTech-платформой.",
+      item1: "2-е место на хакатоне с EdTech-платформой.",
       item2: "3-е место на хакатоне с образовательным проектом.",
       item3: "Komektez — проект в сфере здравоохранения для пожилых людей, получивший грант от Президентского фонда."
     },
@@ -383,8 +389,7 @@ window.I18N = {
       heading: "Планы на будущее",
       item1: "Сосредоточиться на backend-разработке на Go.",
       item2: "Найти backend-стажировку летом 2027 года.",
-      item3: "Создавать REST API-сервисы с PostgreSQL и Docker, а также игровой сервер на Go для мультиплеера Unity.",
-      item4: "Изучать новые языки программирования."
+      item3: "Изучать новые языки."
     },
     timeline: {
       heading: "Мой путь",
@@ -402,7 +407,7 @@ window.I18N = {
       },
       card2: {
         title: "Платформа рекомендаций фильмов",
-        desc: "Веб-платформа, рекомендующая фильмы на основе предпочтений пользователя."
+        desc: "Веб-платформа для рекомендаций фильмов."
       },
       card3: {
         title: "Игры на Unity",
@@ -417,7 +422,11 @@ window.I18N = {
       heading: "Контакты",
       emailLabel: "Email",
       githubLabel: "GitHub",
-      githubText: "github.com/Zhansaya318"
+      githubText: "github.com/Zhansaya318",
+      phoneLabel: "Телефон",
+      phoneValue: "+7 (700) 000-00-00",
+      addressLabel: "Адрес",
+      addressValue: "Алматы, Казахстан"
     },
     form: {
       heading: "Отправить сообщение",
@@ -439,7 +448,7 @@ window.I18N = {
     },
     privacy: {
       heading: "Конфиденциальность",
-      text: "Этот сайт не собирает личные данные. Только языковые и тематические предпочтения сохраняются в localStorage вашего браузера."
+      text: "Этот сайт не собирает личные данные. В localStorage вашего браузера сохраняются только выбранные язык и тема."
     },
     notFound: {
       heading: "Страница не найдена",
