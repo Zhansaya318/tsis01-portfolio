@@ -32,7 +32,7 @@
   --shadow: 0 1px 2px rgba(34, 38, 46, 0.06), 0 6px 20px rgba(34, 38, 46, 0.08);
   --error: #b3261e;
   --error-bg: #f3e0df;
-  --string: #b08a5a;
+  --string: #5a7196;
 }
 
 /* dark theme */
@@ -48,7 +48,7 @@
   --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.35);
   --error: #f2b8b5;
   --error-bg: #3a2422;
-  --string: #c9a063;
+  --string: #8fa6c9;
 }
 
 /* ---- reset ---- */
