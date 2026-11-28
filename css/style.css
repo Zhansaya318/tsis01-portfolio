@@ -471,7 +471,6 @@ body.is-fading .section-list li {
   .nav-toggle {
     display: inline-flex;
     align-self: center;
-    margin-top: 8px;
   }
   .nav {
     position: relative;
