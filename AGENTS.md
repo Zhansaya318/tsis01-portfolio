@@ -104,7 +104,9 @@ A change is acceptable when all of these hold:
    themes.
 4. Both light and dark themes work and the toggle is remembered across reloads.
 5. Everything works as plain static files — no build step, no server-side code.
-6. No private data (phone number, home address, etc.) is included anywhere.
+6. No private data is included anywhere. The contact page shows only a placeholder
+   phone (`+7 (700) 000-00-00`) and a city-level address (Almaty, Kazakhstan), as
+   required by the course; never replace them with real personal data.
 7. No "lorem ipsum", no invented facts, no fake links or images. Use only the owner
    information documented in the README and the existing translations.
 
