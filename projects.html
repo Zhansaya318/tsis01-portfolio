@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-default>Amanbay Zhansaya — Projects</title>
+    <meta name="description" content="Projects and learning path of Amanbay Zhansaya: Go backend, Unity games, web platforms and 3D modeling." />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="projects">
+    <a class="skip-link" href="#main" data-i18n="nav.skip">Skip to content</a>
+
+    <header class="site-header">
+      <div class="avatar" aria-hidden="true">AZ</div>
+      <div class="identity">
+        <h1 data-i18n="owner.name">Amanbay Zhansaya</h1>
+        <p class="tagline" data-i18n="owner.tagline">Backend developer · game maker · student</p>
+      </div>
+
+      <div class="controls">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang-btn="en" data-i18n-aria="nav.ariaLang">ENG</button>
+          <button type="button" data-lang-btn="kk" data-i18n-aria="nav.ariaLang">ҚАЗ</button>
+          <button type="button" data-lang-btn="ru" data-i18n-aria="nav.ariaLang">РУС</button>
+        </div>
+        <button type="button" class="icon-btn" data-theme-btn data-i18n-aria="nav.ariaTheme" aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+          </svg>
+        </button>
+        <button type="button" class="icon-btn nav-toggle" data-nav-toggle aria-expanded="false" data-i18n-aria="nav.ariaMenu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav-list" data-nav-menu>
+          <li><a href="index.html" data-nav-link data-i18n="nav.home">Home</a></li>
+          <li><a href="projects.html" data-nav-link data-i18n="nav.projects">Projects</a></li>
+          <li><a href="contact.html" data-nav-link data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="site-main" id="main">
+      <section data-reveal>
+        <h2 data-i18n="timeline.heading">My path</h2>
+        <div class="timeline">
+          <div class="timeline-track" data-timeline-track>
+            <div class="timeline-line" data-timeline-line></div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-point" data-timeline-point></span>
+            <p class="timeline-year">2019–2021</p>
+            <p class="timeline-text" data-i18n="timeline.item1">Python and first games</p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-point" data-timeline-point></span>
+            <p class="timeline-year">2021</p>
+            <p class="timeline-text" data-i18n="timeline.item2">Web development, JavaScript</p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-point" data-timeline-point></span>
+            <p class="timeline-year">2023</p>
+            <p class="timeline-text" data-i18n="timeline.item3">Unity (C#) 2D/3D games and 3D modeling in 3ds Max</p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-point" data-timeline-point></span>
+            <p class="timeline-year">2024</p>
+            <p class="timeline-text" data-i18n="timeline.item4">Started KBTU</p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-point" data-timeline-point></span>
+            <p class="timeline-year">2026</p>
+            <p class="timeline-text" data-i18n="timeline.item5">Go backend</p>
+          </div>
+        </div>
+      </section>
+
+      <section data-reveal>
+        <h2 data-i18n="projects.heading">Projects</h2>
+        <div class="cards">
+          <article class="card" data-tilt>
+            <h3 data-i18n="projects.card1.title">expense-analyzer</h3>
+            <p data-i18n="projects.card1.desc">A Go CLI tool that analyzes expenses concurrently using a worker pool built on goroutines and channels.</p>
+            <ul class="tags"><li>Go</li><li>goroutines</li><li>channels</li></ul>
+          </article>
+          <article class="card" data-tilt>
+            <h3 data-i18n="projects.card2.title">Movie recommendation platform</h3>
+            <p data-i18n="projects.card2.desc">A web platform that recommends films based on user preferences.</p>
+            <ul class="tags"><li>Django</li><li>TypeScript</li></ul>
+          </article>
+          <article class="card" data-tilt>
+            <h3 data-i18n="projects.card3.title">Unity games</h3>
+            <p data-i18n="projects.card3.desc">A shooter, a maze, an endless runner, an open-world action game, board games, multiplayer games and games with unusual logic and virtual worlds.</p>
+            <ul class="tags"><li>Unity</li><li>C#</li></ul>
+          </article>
+          <article class="card" data-tilt>
+            <h3 data-i18n="projects.card4.title">3D modeling</h3>
+            <p data-i18n="projects.card4.desc">A house interior inspired by the Gorillaz universe, a traditional Japanese house exterior, and an animated subway station and train car.</p>
+            <ul class="tags"><li>3ds Max</li></ul>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p data-i18n="footer.rights">Amanbay Zhansaya. No personal data collected.</p>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
